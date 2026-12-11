@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Threadball – Confidentialité · Privacy</title>
+<meta name="robots" content="noindex">
+<style>
+:root { color-scheme: light dark; --bg:#ffffff; --fg:#1d1d1f; --muted:#6e6e73; --rule:#d2d2d7; --link:#0a66c2; }
+@media (prefers-color-scheme: dark) { :root { --bg:#111113; --fg:#f5f5f7; --muted:#a1a1a6; --rule:#3a3a3c; --link:#6cb4ff; } }
+html { background: var(--bg); }
+body { margin: 0 auto; max-width: 44rem; padding: 2rem 16px 4rem; font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif; color: var(--fg); background: var(--bg); }
+nav { font-size: 15px; margin-bottom: 1.5rem; }
+nav a, a { color: var(--link); }
+h1 { font-size: 1.7rem; line-height: 1.25; margin: 0 0 .25rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+.date { color: var(--muted); margin-top: 0; }
+ul { padding-left: 1.2rem; }
+li { margin: .35rem 0; }
+section + section { border-top: 1px solid var(--rule); margin-top: 3rem; padding-top: 2rem; }
+.todo { background: #ffec80; color: #000; padding: .2rem .4rem; display: inline-block; }
+</style>
+</head>
+<body>
+<nav><a href="#fr" hreflang="fr">Français</a> · <a href="#en" hreflang="en">English</a></nav>
+<section id="fr" lang="fr">
+<h1>Politique de confidentialité de Threadball</h1>
+<p class="date">Dernière mise à jour : 11 décembre 2026</p>
+<p>Threadball est une app pour iPhone qui réunit dans un seul fil vos comptes Bluesky et Mastodon, vos podcasts, vos sites, des actualités de jeux Steam, des créateurs itch.io et des versions de logiciels. Cette politique s’applique à l’app et à ses versions bêta diffusées par TestFlight.</p>
+<h2>En bref</h2>
+<ul>
+<li>Il n’y a pas de compte Threadball, et le développeur n’a aucun serveur pour l’app.</li>
+<li>Le développeur ne collecte aucune donnée sur vous : ni statistiques, ni publicité, ni pistage, ni rapport de plantage intégré à l’app.</li>
+<li>Vos sessions Bluesky et Mastodon restent dans le Trousseau de votre iPhone.</li>
+<li>Threadball s’adresse directement aux services que vous ajoutez, et chacun ne reçoit que ce qu’il lui faut pour vous répondre.</li>
+</ul>
+<h2>1. Ce que reçoit le développeur</h2>
+<p>Rien, de la part de l’app. Elle ne contient aucun outil de statistiques, de publicité, d’attribution ou de rapport de plantage, n’utilise pas l’identifiant publicitaire et ne vous suit pas d’une app ou d’un site à l’autre. Aucune donnée ne passe par un serveur du développeur.</p>
+<p>Le développeur ne reçoit que ce que vous choisissez de lui envoyer :</p>
+<ul>
+<li>pendant la bêta, les commentaires et les captures d’écran que vous envoyez par TestFlight, le service de bêta d’Apple, qui peut aussi lui transmettre des rapports de plantage, selon les conditions d’Apple ;</li>
+<li>les messages que vous écrivez à l’adresse de contact ci-dessous.</li>
+</ul>
+<p>Il s’en sert seulement pour vous répondre et pour améliorer Threadball, et ne les vend ni ne les partage.</p>
+<h2>2. Ce qui reste sur votre iPhone</h2>
+<ul>
+<li>Vos sessions : pour chaque compte Bluesky ou Mastodon, les jetons d’accès (et, pour Bluesky, les clés qui signent les demandes) sont rangés dans le Trousseau d’iOS, réservés à cet iPhone et jamais synchronisés par le Trousseau iCloud. Votre mot de passe n’y est pas : vous le saisissez seulement sur la page sécurisée du réseau.</li>
+<li>Vos sources et vos préférences : la liste de vos comptes, vos sites, vos podcasts (positions d’écoute, épisodes écoutés, file « À suivre », téléchargements), vos jeux Steam, comptes itch.io et dépôts de code, vos sujets d’Explorer, le brouillon de votre publication, votre place dans le Fil, ce que chaque compte affiche dans le Fil, et des réglages comme la langue, la couleur ou l’icône.</li>
+<li>Le point de reprise du Fil : les cartes autour de votre lecture et leurs traductions. Il n’est pas inclus dans les sauvegardes.</li>
+<li>« Déjà lus » : les cartes lues dans le Fil et l’heure de leur lecture, gardées trente jours pour que vous puissiez les retrouver dans Rechercher, puis effacées. Cet historique n’est pas inclus dans les sauvegardes.</li>
+<li>Les publications et les comptes que vous avez signalés, masqués ou bloqués : une liste gardée sur l’iPhone pour les retirer aussitôt de vos listes.</li>
+<li>Les épisodes téléchargés (non inclus dans les sauvegardes), des copies en cache des sources et des images, et des fichiers temporaires (photos et vidéos préparées pour l’envoi, export OPML) qu’iOS efface.</li>
+</ul>
+<p>Threadball n’utilise ni iCloud ni CloudKit. Les sauvegardes de votre iPhone peuvent contenir vos sources et vos préférences ; vos sessions, réservées à cet iPhone, ne passent pas sur un autre appareil.</p>
+<h2>3. Ce que reçoivent les services que vous ajoutez</h2>
+<p>Threadball se connecte directement à chaque service. Comme lors de toute connexion à Internet, chacun voit l’adresse IP de votre iPhone et des informations techniques comme le nom et la version de l’app. La politique de confidentialité de chaque service s’applique à ce qu’il reçoit.</p>
+<ul>
+<li>Bluesky, si vous ajoutez un compte. Pour trouver votre compte, puis d’autres comptes, un identifiant (nom de compte ou DID) est cherché auprès de bsky.social, de l’annuaire plc.directory, du DNS ou du domaine de cet identifiant. Votre serveur Bluesky (bsky.social par défaut, ou le vôtre), qui transmet les demandes aux services de Bluesky, reçoit ensuite vos jetons et ce que vous faites dans l’app avec ce compte : lecture du fil, des conversations et des notifications, publications (texte, photos), J’aime, reposts, citations, réponses, signets, abonnements, recherches, mots masqués, réglages du fil, signalements, blocages et comptes masqués. Un signalement est transmis au service de modération de Bluesky avec la publication ou le compte signalé, le motif choisi et votre commentaire éventuel. Sur Bluesky, un blocage est public. Les vidéos que vous publiez sont envoyées à video.bsky.app. Les profils, les publications d’un compte et la recherche de comptes passent aussi par le service public de Bluesky (public.api.bsky.app), sans vos jetons. Pendant la connexion, le serveur de Bluesky lit une fiche publique qui décrit Threadball, hébergée sur GitHub Pages ; l’app ne la lit pas et n’y envoie rien vous concernant.</li>
+<li>Mastodon, si vous ajoutez un compte. Le serveur que vous indiquez reçoit l’enregistrement de Threadball comme application, puis votre jeton et ce que vous faites avec ce compte : fil, conversations, profils, notifications, position de lecture, publications (texte, langue, photos, vidéos), J’aime, boosts, signets, votes, abonnements, recherches, filtres, signalements, blocages et comptes masqués. Un signalement est transmis aux modérateurs de votre serveur avec le compte et la publication signalés, le motif choisi et votre commentaire éventuel ; si le compte signalé est sur un autre serveur, il est aussi transmis aux modérateurs de ce serveur.</li>
+<li>Apple, pour la recherche de podcasts : les mots cherchés et le pays de votre iPhone.</li>
+<li>Les services que vous suivez ou cherchez : sites et podcasts (flux, épisodes, images), Steam (Valve), itch.io, GitHub, GitLab, Codeberg et les autres serveurs de code que vous indiquez. Ils reçoivent les adresses, noms et mots nécessaires (adresse d’un site, nom d’un jeu, identifiant d’un créateur, propriétaire et nom d’un dépôt) et, pour Steam, une langue et un pays tirés des réglages de votre iPhone. Threadball lit ces flux et fait ces recherches sans compte, sans jeton et sans cookie.</li>
+<li>Les serveurs qui hébergent les images, vidéos et émojis des cartes, et la page du premier lien écrit dans une nouvelle publication (pour son aperçu), reçoivent une simple demande de téléchargement, sans vos jetons.</li>
+<li>Les articles que vous ouvrez s’affichent dans Safari, à l’intérieur de Threadball : c’est Safari qui se connecte au site.</li>
+</ul>
+<p>Photos et vidéos : vous les choisissez dans le sélecteur d’iOS. Threadball ne voit que celles que vous choisissez, les réencode sans leurs métadonnées, dont le lieu de prise de vue, avant l’envoi, et n’enregistre rien dans Photos.</p>
+<h2>4. Traduction</h2>
+<p>Les publications sont traduites par la traduction intégrée à iOS (le framework Translation d’Apple), selon les conditions d’Apple ; iOS peut vous proposer de télécharger des langues. La langue d’origine est reconnue sur l’iPhone. Threadball n’envoie aucun texte à un autre service de traduction. Les traductions sont gardées sur l’iPhone, dans le point de reprise du Fil.</p>
+<h2>5. Autorisations</h2>
+<ul>
+<li>Notifications : seulement la pastille sur l’icône, sans alerte, sans son et sans notification push. Elle est demandée quand vous activez « Pastille des cartes non lues » dans Préférences.</li>
+<li>Actualisation en arrière-plan : seulement si la pastille est activée, pour lire les dernières publications de vos sources et mettre le nombre à jour.</li>
+<li>Audio en arrière-plan : pour écouter les podcasts.</li>
+</ul>
+<p>Threadball n’utilise ni l’appareil photo, ni le micro, ni la localisation, ni les contacts, ni le Bluetooth, ni le réseau local, et ne vous demande pas l’autorisation de vous suivre.</p>
+<h2>6. Supprimer vos données</h2>
+<ul>
+<li>Un compte : dans Sources, touchez le compte, puis « Se déconnecter de Bluesky » ou « Se déconnecter de Mastodon ». La session est effacée du Trousseau et Threadball demande au réseau d’y mettre fin. Vous pouvez aussi retirer Threadball des applications autorisées, dans les réglages de votre compte Mastodon.</li>
+<li>Une source : dans Sources, appuyez longuement sur sa ligne, puis touchez « Ne plus suivre », ou passez par sa page.</li>
+<li>Un compte bloqué ou masqué : dans sa fenêtre, touchez « … », puis « Débloquer » ou « Ne plus masquer ». Un compte masqué après un signalement : touchez « Afficher à nouveau ses publications » dans sa fenêtre. Les publications signalées restent masquées sur cet iPhone.</li>
+<li>L’historique « Déjà lus » : Préférences › « Effacer l’historique ». Les épisodes téléchargés : Sources › Podcasts › « Téléchargements » › « Tout supprimer ».</li>
+<li>Tout : supprimez l’app ; iOS efface ses fichiers et ses réglages. iOS peut garder des éléments du Trousseau après la suppression d’une app : déconnectez d’abord vos comptes.</li>
+</ul>
+<p>Ce que vous avez fait sur un réseau (publications, J’aime, abonnements, signets, filtres, mots masqués, blocages, comptes masqués, signalements) appartient à votre compte chez ce réseau : gérez-le ou supprimez-le chez lui.</p>
+<h2>7. Vos droits</h2>
+<p>Le développeur ne détient aucune donnée vous concernant, en dehors des messages et des commentaires que vous lui envoyez. Pour y accéder ou les faire effacer, écrivez à l’adresse ci-dessous.</p>
+<h2>8. Modifications</h2>
+<p>Si cette politique change, la nouvelle version sera publiée sur cette page, avec sa date.</p>
+<h2>9. Contact</h2>
+<p><a href="mailto:contact@jcwiart.com">contact@jcwiart.com</a></p>
+</section>
+<section id="en" lang="en">
+<h1>Threadball Privacy Policy</h1>
+<p class="date">Last updated: 11 December 2026</p>
+<p>Threadball is an iPhone app that brings your Bluesky and Mastodon accounts, podcasts, websites, Steam game news, itch.io creators and software releases into one feed. This policy covers the app and its beta versions distributed through TestFlight.</p>
+<h2>In short</h2>
+<ul>
+<li>There is no Threadball account, and the developer runs no server for the app.</li>
+<li>The developer collects no data about you: no analytics, no advertising, no tracking, and no crash reporting built into the app.</li>
+<li>Your Bluesky and Mastodon sessions stay in your iPhone’s Keychain.</li>
+<li>Threadball talks directly to the services you add, and each one receives only what it needs to answer you.</li>
+</ul>
+<h2>1. What the developer receives</h2>
+<p>Nothing from the app. It contains no analytics, advertising, attribution or crash-reporting tool, does not use the advertising identifier, and does not track you across apps or websites. No data goes through a server of the developer.</p>
+<p>The developer only receives what you choose to send:</p>
+<ul>
+<li>during the beta, the feedback and screenshots you send through TestFlight, Apple’s beta service, which may also pass on crash reports under Apple’s terms;</li>
+<li>the messages you write to the contact address below.</li>
+</ul>
+<p>The developer uses them only to answer you and to improve Threadball, and neither sells nor shares them.</p>
+<h2>2. What stays on your iPhone</h2>
+<ul>
+<li>Your sessions: for each Bluesky or Mastodon account, the access tokens (and, for Bluesky, the keys that sign requests) are kept in the iOS Keychain, for this iPhone only, and never synced through iCloud Keychain. Your password is not stored: you only type it on the network’s secure page.</li>
+<li>Your sources and preferences: your list of accounts, your websites, your podcasts (playback positions, episodes played, Up Next, downloads), your Steam games, itch.io accounts and code repositories, your Explore topics, the draft of your post, your place in the Feed, what each account shows in the Feed, and settings such as language, color or icon.</li>
+<li>The Feed’s checkpoint: the cards around your reading point and their translations. It is excluded from backups.</li>
+<li>Already Read: the cards you read in the Feed and when you read them, kept for 30 days so you can find them again in Search, then erased. This history is excluded from backups.</li>
+<li>The posts and accounts you reported, muted or blocked: a list kept on the iPhone to remove them from your lists at once.</li>
+<li>Downloaded episodes (excluded from backups), cached copies of sources and images, and temporary files (photos and videos prepared for upload, OPML exports) that iOS clears.</li>
+</ul>
+<p>Threadball uses neither iCloud nor CloudKit. Your iPhone’s backups may include your sources and preferences; your sessions are for this iPhone only and do not move to another device.</p>
+<h2>3. What the services you add receive</h2>
+<p>Threadball connects directly to each service. As with any internet connection, each one sees your iPhone’s IP address and technical details such as the app’s name and version. Each service’s own privacy policy applies to what it receives.</p>
+<ul>
+<li>Bluesky, if you add an account. To find your account, and later other accounts, an identifier (handle or DID) is looked up with bsky.social, the plc.directory directory, DNS, or that identifier’s own domain. Your Bluesky server (bsky.social by default, or your own), which passes requests on to Bluesky’s services, then receives your tokens and what you do with that account in the app: reading the timeline, threads and notifications, posts (text, photos), likes, reposts, quotes, replies, bookmarks, follows, searches, muted words, feed settings, reports, blocks and muted accounts. A report is sent to Bluesky’s moderation service with the reported post or account, the reason you chose and your optional comment. On Bluesky, blocks are public. Videos you post are sent to video.bsky.app. Profiles, an account’s posts and account search also go through Bluesky’s public service (public.api.bsky.app), without your tokens. During sign-in, Bluesky’s server reads a public file describing Threadball, hosted on GitHub Pages; the app never reads it and sends nothing about you there.</li>
+<li>Mastodon, if you add an account. The server you enter receives Threadball’s registration as an app, then your token and what you do with that account: timeline, threads, profiles, notifications, reading position, posts (text, language, photos, videos), likes, boosts, bookmarks, poll votes, follows, searches, filters, reports, blocks and muted accounts. A report is sent to your server’s moderators with the reported account and post, the reason you chose and your optional comment; if the reported account is on another server, it is also sent to that server’s moderators.</li>
+<li>Apple, for podcast search: the words you search for and your iPhone’s country.</li>
+<li>The services you follow or search: websites and podcasts (feeds, episodes, artwork), Steam (Valve), itch.io, GitHub, GitLab, Codeberg and other code servers you enter. They receive the addresses, names and words needed (a website’s address, a game’s name, a creator’s username, a repository’s owner and name) and, for Steam, a language and a country taken from your iPhone’s settings. Threadball reads these feeds and makes these searches without any account, token or cookie.</li>
+<li>The servers hosting the images, videos and emoji shown in cards, and the page of the first link written in a new post (for its preview), receive a plain download request, without your tokens.</li>
+<li>Articles you open are shown by Safari inside Threadball: Safari connects to the website.</li>
+</ul>
+<p>Photos and videos: you choose them in the iOS picker. Threadball sees only the ones you choose, re-encodes them without their metadata, including where they were taken, before upload, and never saves anything to Photos.</p>
+<h2>4. Translation</h2>
+<p>Posts are translated by the translation built into iOS (Apple’s Translation framework), under Apple’s terms; iOS may offer to download languages. The original language is recognized on the iPhone. Threadball sends no text to any other translation service. Translations are kept on the iPhone, in the Feed’s checkpoint.</p>
+<h2>5. Permissions</h2>
+<ul>
+<li>Notifications: only the badge on the icon, with no alerts, no sounds and no push notifications. It is requested when you turn on “Badge for Unread Cards” in Settings.</li>
+<li>Background App Refresh: only when the badge is on, to read your sources’ newest posts and update the number.</li>
+<li>Background audio: to play podcasts.</li>
+</ul>
+<p>Threadball does not use the camera, microphone, location, contacts, Bluetooth or local network, and does not ask permission to track you.</p>
+<h2>6. Deleting your data</h2>
+<ul>
+<li>An account: in Sources, tap the account, then “Sign Out of Bluesky” or “Sign Out of Mastodon”. The session is deleted from the Keychain and Threadball asks the network to end it. You can also remove Threadball from the authorized apps in your Mastodon account’s settings.</li>
+<li>A source: in Sources, touch and hold its row, then tap “Unfollow”, or use its page.</li>
+<li>A blocked or muted account: on its profile, tap “…”, then “Unblock” or “Unmute”. An account hidden after a report: tap “Show Their Posts Again” on its profile. Reported posts stay hidden on this iPhone.</li>
+<li>Already Read: Settings › “Clear History”. Downloaded episodes: Sources › Podcasts › “Downloads” › “Delete All”.</li>
+<li>Everything: delete the app; iOS erases its files and settings. iOS may keep Keychain items after an app is deleted, so sign out of your accounts first.</li>
+</ul>
+<p>What you did on a network (posts, likes, follows, bookmarks, filters, muted words, blocks, muted accounts, reports) belongs to your account with that network: manage or delete it there.</p>
+<h2>7. Your rights</h2>
+<p>The developer holds no data about you apart from the messages and feedback you send. To access them or have them deleted, write to the address below.</p>
+<h2>8. Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with its date.</p>
+<h2>9. Contact</h2>
+<p><a href="mailto:contact@jcwiart.com">contact@jcwiart.com</a></p>
+</section>
+</body>
+</html>
